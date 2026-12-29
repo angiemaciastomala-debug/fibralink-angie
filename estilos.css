@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5fa;
+    color: #26364a;
+    line-height: 1.6;
+}
+
+.encabezado {
+    background: linear-gradient(135deg, #102b50, #176b87);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.encabezado h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.encabezado p {
+    font-size: 16px;
+}
+
+.contenido-cuerpo {
+    display: flex;
+    gap: 25px;
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 0 20px;
+    align-items: flex-start;
+}
+
+.principal {
+    flex: 3;
+    min-width: 0;
+}
+
+.seccion {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.seccion h2 {
+    color: #176b87;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #dceaf0;
+    padding-bottom: 8px;
+}
+
+.tarjeta {
+    background-color: #f5f9fc;
+    border: 1px solid #dce8ef;
+    border-radius: 10px;
+    padding: 18px;
+    margin: 15px 0;
+}
+
+.tarjeta h3 {
+    color: #174c70;
+    margin-bottom: 8px;
+}
+
+.precio {
+    color: #087e8b;
+    font-size: 23px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.tabla th {
+    background-color: #176b87;
+    color: white;
+}
+
+.tabla th,
+.tabla td {
+    border: 1px solid #d5e0e8;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabla tr:nth-child(even) {
+    background-color: #f0f6f9;
+}
+
+.formulario label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 11px;
+    margin-top: 5px;
+    border: 1px solid #bdcbd6;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.boton {
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin-top: 15px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.boton:hover {
+    background-color: #10536c;
+}
+
+.lateral {
+    flex: 1;
+    background-color: #e2f0f5;
+    padding: 22px;
+    border-radius: 12px;
+}
+
+.lateral h2 {
+    color: #176b87;
+    margin-bottom: 12px;
+}
+
+.pie {
+    background-color: #102b50;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+@media (max-width: 750px) {
+    .contenido-cuerpo {
+        flex-direction: column;
+    }
+
+    .principal,
+    .lateral {
+        width: 100%;
+    }
+
+    .tabla {
+        font-size: 13px;
+    }
+
+    .tabla th,
+    .tabla td {
+        padding: 7px;
+    }
+}
