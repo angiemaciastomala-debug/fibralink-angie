@@ -83,43 +83,85 @@
             <section class="seccion">
                 <h2>Solicita tu servicio</h2>
 
-                <form class="formulario">
-                    <label>Nombre completo:</label>
-                    <input type="text" placeholder="Escribe tu nombre">
+                <form class="formulario" id="formularioSolicitud">
 
-                    <label>Correo electrónico:</label>
-                    <input type="email" placeholder="Escribe tu correo">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre"
+                        placeholder="Escribe tu nombre" required>
 
-                    <label>Plan de interés:</label>
-                    <select>
-                        <option>Plan Básico</option>
-                        <option>Plan Plus</option>
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo"
+                        placeholder="Escribe tu correo" required>
+
+                    <label for="plan">Plan de interés:</label>
+                    <select id="plan" required>
+                        <option value="">Selecciona un plan</option>
+                        <option value="Plan Básico">Plan Básico</option>
+                        <option value="Plan Plus">Plan Plus</option>
                     </select>
 
-                    <label>Mensaje:</label>
-                    <textarea rows="4" placeholder="Escribe tu mensaje"></textarea>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" rows="4"
+                        placeholder="Escribe tu mensaje" required></textarea>
 
-                    <button type="button" class="boton">Enviar solicitud</button>
+                    <button type="submit" class="boton">
+                        Enviar solicitud
+                    </button>
+
+                    <p id="respuestaFormulario" role="status"></p>
+
                 </form>
+            </section>
+
+            <section class="seccion">
+                <h2>Sobre el proyecto</h2>
+
+                <p>
+                    Este sitio web fue desarrollado por
+                    <strong>Angie Maitte Macías Tomalá</strong>,
+                    como proyecto académico de Diseño y Desarrollo Web.
+                </p>
+
+                <p>Curso: 2do Bachillerato B</p>
             </section>
 
         </main>
 
         <aside class="lateral">
+
             <h2>Sobre Fibralink</h2>
-            <p>Somos una empresa dedicada a ofrecer servicios de Internet para hogares y familias.</p>
+            <p>
+                Somos una empresa dedicada a ofrecer servicios
+                de Internet para hogares y familias.
+            </p>
 
             <h2>Contacto</h2>
             <p>Correo: contacto@fibralink.com</p>
             <p>Atención al cliente</p>
+
         </aside>
 
     </div>
 
     <footer class="pie">
         <p>Fibralink - Conectando tu mundo</p>
+        <p>Proyecto académico realizado por Angie Maitte Macías Tomalá</p>
         <p>Todos los derechos reservados</p>
     </footer>
 
+    <script>
+        document.getElementById("formularioSolicitud")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+                document.getElementById("respuestaFormulario").textContent =
+                    "¡Gracias! Tu solicitud fue registrada como demostración. No se han enviado datos.";
+
+                this.reset();
+            });
+    </script>
+
 </body>
 </html>
+
